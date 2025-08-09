@@ -1,0 +1,15 @@
+{
+  "services": [
+    {
+      "name": "ferc-rename",
+      "env": {
+        "NODE_ENV": "production",
+        "DATA_DIR": "/data"
+      },
+      "volumes": [
+        { "name": "data", "mountPath": "/data" }
+      ],
+      "source": { "type": "dockerfile", "path": "." }
+    }
+  ]
+}
